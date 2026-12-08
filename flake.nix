@@ -17,7 +17,7 @@
       let
         pkgs = import nixpkgs { inherit system; };
 
-        pythonEnv = pkgs.python314.withPackages (
+        pythonEnv = pkgs.python313.withPackages (
           ps: with ps; [
             jupyter
             jupyterlab
@@ -26,6 +26,8 @@
             pandas
             matplotlib
             scipy
+            scikit-learn
+            tensorflow
           ]
         );
       in
