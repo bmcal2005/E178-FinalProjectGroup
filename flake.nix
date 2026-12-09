@@ -28,6 +28,7 @@
             scipy
             scikit-learn
             tensorflow
+            keras
           ]
         );
       in
